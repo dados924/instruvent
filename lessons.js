@@ -1,0 +1,20 @@
+(function(g){const L=[
+{id:'b1',level:'Beginner',title:'Find every C',goal:'Name any C on the keyboard without counting.',
+text:'Black keys come in groups of two and three. C is the white key just left of every group of two. Press the glowing Cs from low to high: the same note name sounds higher each time. That jump is called an octave, and the 88 keys span a bit over seven of them.',
+notes:'C2:2 C3:2 C4:2 C5:2 C6:2 C5 C4 C3 C2:2'},
+{id:'b2',level:'Beginner',title:'Five-finger position (C to G)',goal:'Play C D E F G smoothly, one finger per key.',
+text:'Rest your right thumb on middle C and let fingers 2, 3, 4, 5 fall on D, E, F, G. Keep the wrist level and the fingertips rounded, as if holding a small ball. Aim for every note to have the same volume. Speed comes later.',
+notes:'C4 D4 E4 F4 G4 F4 E4 D4 C4:2 C4 E4 D4 F4 E4 G4 F4 E4 D4 C4:2'},
+{id:'b3',level:'Beginner',title:'Counting beats: quarter, half, whole',goal:'Hold notes for the right number of counts.',
+text:'Count a steady 1 2 3 4. A quarter note lasts one count, a half note two, a whole note four. The glowing bar is as tall as the note is long: stay on the key until the bar has passed. Count out loud; it feels silly and it works.',
+notes:'C4 C4 C4 C4 E4:2 E4:2 G4:4 E4:2 C4:2 D4 D4 E4 F4 G4:4 C4:4'},
+{id:'e1',level:'Elementary',title:'The major scale (W W H W W W H)',goal:'Explain how a major scale is built and play two of them.',
+text:'A scale is a ladder of notes. The major scale always climbs whole step, whole step, half step, whole, whole, whole, half. From C that lands entirely on white keys. Start from G and the same pattern forces you onto a black key, F sharp, to keep the half step in the right place.',
+notes:'C4 D4 E4 F4 G4 A4 B4 C5:2 G4 A4 B4 C5 D5 E5 F#5 G5:2'},
+{id:'e2',level:'Elementary',title:'Triads: root, third, fifth',goal:'Build C, F and G major triads and hear why they sound stable.',
+text:'A major triad stacks a major third (four half steps) and then a minor third (three). The notes are called root, third and fifth. Here you play each triad one note at a time (an arpeggio). C, F and G are the three chords behind countless songs.',
+notes:'C4 E4 G4 C5 G4 E4 C4:2 F4 A4 C5 A4 F4:2 G3 B3 D4 B3 G3:2 C4 E4 G4 C5:4'},
+{id:'i1',level:'Intermediate',title:'The pop loop: I–V–vi–IV on bass',goal:'Play the roots of C, G, A minor, F and record them as a bass track.',
+text:'Four chords in a loop carry hundreds of pop songs. In C they are C, G, A minor and F. The bass plays only the roots, low and steady, while other instruments add chords and melody. Play it twice, then record it on the Bass track in the Arrangement section and layer a piano part over it.',
+notes:'C2:4 G1:4 A1:4 F1:4 C2:4 G1:4 A1:4 F1:2 G1:2 C2:4'}];
+g.IV=Object.assign(g.IV||{},{LESSONS:L});if(typeof module!='undefined')module.exports=g.IV;})(typeof window!='undefined'?window:globalThis);
